@@ -1,0 +1,8 @@
+{
+    "name": "tabularhost/mikrotik",
+    "description": "MikroTik live console, connection diagnostics and one-click RADIUS setup for the TabularHost portal.",
+    "type": "library",
+    "license": "MIT",
+    "require": { "php": ">=7.4", "ext-json": "*" },
+    "autoload": { "psr-4": { "TabularHost\\MikroTik\\": "src/" } }
+}
